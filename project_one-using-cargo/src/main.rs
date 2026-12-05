@@ -5,6 +5,11 @@ Run
 ===
 cargo run
 
+
+Test run
+--------
+cargo test
+
 Format the code
 ---------------
 cargo fmt
