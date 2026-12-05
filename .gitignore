@@ -26,3 +26,5 @@ rustc-ice-*.txt
 
 # EddyGiusepe:
 hello_world
+hello_name
+variables
